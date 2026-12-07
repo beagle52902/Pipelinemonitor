@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T09:12:21.419225+00:00",
+  "last_updated": "2026-12-07T22:49:43.508736+00:00",
   "pipelines": {
     "tgp": {
       "status": "active",
@@ -96,8 +96,8 @@
       "posting": {
         "title": "View Report",
         "date": "Operational Alert",
-        "summary": "Fri Dec 04 07:39:00 CST 2026",
-        "url": "/ipost/base/popup-report/3842?asset=EGT&title=Critical+Notices"
+        "summary": "Mon Dec 07 07:49:00 CST 2026",
+        "url": "/ipost/base/popup-report/3846?asset=EGT&title=Critical+Notices"
       },
       "name": "EGT",
       "url": "https://pipelines.energytransfer.com/ipost/notice/enbl-critical?asset=EGT"
