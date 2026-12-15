@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T17:16:03.705614+00:00",
+  "last_updated": "2026-12-15T13:22:20.115180+00:00",
   "pipelines": {
     "tgp": {
       "status": "active",
@@ -64,7 +64,7 @@
       "url": "https://ebb.tceconnects.com/infopost/"
     },
     "anr": {
-      "status": "error",
+      "status": "none",
       "posting": null,
       "name": "ANR",
       "url": "https://ebb.tceconnects.com/infopost/"
