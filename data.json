@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T06:55:36.834989+00:00",
+  "last_updated": "2026-12-26T13:53:24.468164+00:00",
   "pipelines": {
     "tgp": {
       "status": "active",
@@ -106,9 +106,9 @@
       "status": "active",
       "posting": {
         "title": "Operational Alert",
-        "date": "Dec 25 2026 6:35 AM",
-        "summary": "Dec 25 2026 9:00 AM",
-        "url": "/ipost/notice/show/76660?asset=FGT"
+        "date": "Dec 26 2026 6:35 AM",
+        "summary": "Dec 26 2026 9:00 AM",
+        "url": "/ipost/notice/show/76695?asset=FGT"
       },
       "name": "FGT",
       "url": "https://pipelines.energytransfer.com/ipost/notice/critical?asset=FGT"
